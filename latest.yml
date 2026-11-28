@@ -1,8 +1,8 @@
-version: 10.15.16
+version: 10.15.17
 files:
-  - url: https://github.com/FactSpeed/factspeed-releases/releases/download/v10.15.16/FactSpeed-Setup-10.15.16.exe
-    sha512: G6ZEEdyPtr08o7HYaseGMhpU9PYvTVoXUc5s4WWaL5TVgLkhi92B+q4gHkUIOQFXbY2WqRbhAfz8VwqKeCoJ0Q==
-    size: 143774176
-path: https://github.com/FactSpeed/factspeed-releases/releases/download/v10.15.16/FactSpeed-Setup-10.15.16.exe
-sha512: G6ZEEdyPtr08o7HYaseGMhpU9PYvTVoXUc5s4WWaL5TVgLkhi92B+q4gHkUIOQFXbY2WqRbhAfz8VwqKeCoJ0Q==
-releaseDate: '2026-11-28T02:16:26.298Z'
+  - url: https://github.com/FactSpeed/factspeed-releases/releases/download/v10.15.17/FactSpeed-Setup-10.15.17.exe
+    sha512: AjHbenDyc2U+Aj/R8c/jPyxVWqHn/nWf/1T2FtjlOT8Vo5qPRfb8FBnhLcVADqH19zDp0aDsIoXI9duuHJZoKw==
+    size: 143774013
+path: https://github.com/FactSpeed/factspeed-releases/releases/download/v10.15.17/FactSpeed-Setup-10.15.17.exe
+sha512: AjHbenDyc2U+Aj/R8c/jPyxVWqHn/nWf/1T2FtjlOT8Vo5qPRfb8FBnhLcVADqH19zDp0aDsIoXI9duuHJZoKw==
+releaseDate: '2026-11-28T17:18:08.153Z'
