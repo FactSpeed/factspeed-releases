@@ -1,28 +1,29 @@
 {
   "produit": "FactSpeed",
-  "latest": "10.15.17",
-  "tag": "v10.15.17",
+  "latest": "10.15.18",
+  "tag": "v10.15.18",
   "date": "2026-11-28",
   "rollout": 100,
   "telecharger": {
-    "windows": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.15.17/FactSpeed-Setup-10.15.17.exe",
-    "windows_taille": 143774013,
+    "windows": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.15.18/FactSpeed-Setup-10.15.18.exe",
+    "windows_taille": 143773927,
     "mac_arm64": null,
     "mac_intel": null,
     "page": "https://github.com/FactSpeed/factspeed-releases/releases/latest"
   },
-  "empreintes": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.15.17/SHA256SUMS.txt",
+  "empreintes": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.15.18/SHA256SUMS.txt",
   "nouveautes": [
     {
       "titre": "Corrigé",
       "items": [
-        "Ancienne clé publique retirée du tableau de vérification : après la"
+        "Synchronisation machine authentifiée (changement de contrat site 28/11,",
+        "Nombre de postes borné lors d'une commande : entier 1 à 200 (le serveur"
       ]
     },
     {
       "titre": "Qualité",
       "items": [
-        "625 tests verts (garde : nouvelle clé présente, ancienne absente,"
+        "628 tests verts (2 gardes portail : en-tête + email transmis avec clé"
       ]
     }
   ]
