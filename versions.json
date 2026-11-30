@@ -1,29 +1,28 @@
 {
   "produit": "FactSpeed",
-  "latest": "10.15.22",
-  "tag": "v10.15.22",
+  "latest": "10.15.23",
+  "tag": "v10.15.23",
   "date": "2026-11-30",
   "rollout": 100,
   "telecharger": {
-    "windows": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.15.22/FactSpeed-Setup-10.15.22.exe",
-    "windows_taille": 143775757,
+    "windows": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.15.23/FactSpeed-Setup-10.15.23.exe",
+    "windows_taille": 143775752,
     "mac_arm64": null,
     "mac_intel": null,
     "page": "https://github.com/FactSpeed/factspeed-releases/releases/latest"
   },
-  "empreintes": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.15.22/SHA256SUMS.txt",
+  "empreintes": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.15.23/SHA256SUMS.txt",
   "nouveautes": [
     {
       "titre": "Ajouté",
       "items": [
-        "Digest quotidien pour l'app mobile officielle (FactSpeed Mobile, APK —",
-        "Démarrage automatique (10 s après l'ouverture, puis toutes les 24 h) —"
+        "Digest enrichi pour l'app mobile v1.1.0 : série du CA sur 7 jours"
       ]
     },
     {
       "titre": "Qualité",
       "items": [
-        "645 tests verts (5 gardes digest : bornes 20/10/20, schéma contrat,"
+        "645 tests verts (bornes étendues 7j/20 documents, téléphone transmis,"
       ]
     }
   ]
