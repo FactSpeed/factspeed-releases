@@ -1,30 +1,34 @@
 {
   "produit": "FactSpeed",
-  "latest": "10.15.19",
-  "tag": "v10.15.19",
-  "date": "2026-11-29",
+  "latest": "10.15.20",
+  "tag": "v10.15.20",
+  "date": "2026-11-30",
   "rollout": 100,
   "telecharger": {
-    "windows": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.15.19/FactSpeed-Setup-10.15.19.exe",
-    "windows_taille": 143774052,
+    "windows": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.15.20/FactSpeed-Setup-10.15.20.exe",
+    "windows_taille": 143774233,
     "mac_arm64": null,
     "mac_intel": null,
     "page": "https://github.com/FactSpeed/factspeed-releases/releases/latest"
   },
-  "empreintes": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.15.19/SHA256SUMS.txt",
+  "empreintes": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.15.20/SHA256SUMS.txt",
   "nouveautes": [
+    {
+      "titre": "Ajouté",
+      "items": [
+        "Choix de l'imprimante ticket dans la caisse : un sélecteur dans la barre"
+      ]
+    },
     {
       "titre": "Corrigé",
       "items": [
-        "Toutes les mentions visibles de l'éditeur adoptent la nouvelle marque :",
-        "L'email de sécurité du compte indique désormais contact@factspeed.com",
-        "Le code machine de l'assistant parle d'« Infinity Pubkom »"
+        "Tickets : retry sur l'imprimante par défaut — si l'imprimante configurée"
       ]
     },
     {
       "titre": "Qualité",
       "items": [
-        "628 tests verts (i18n AR complet, garde 100 %) · typecheck OK"
+        "637 tests verts (6 gardes imprimantes : A4 + tickets 58/80 en microns,"
       ]
     }
   ]
