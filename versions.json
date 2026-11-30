@@ -1,28 +1,36 @@
 {
   "produit": "FactSpeed",
-  "latest": "10.15.23",
-  "tag": "v10.15.23",
+  "latest": "10.15.24",
+  "tag": "v10.15.24",
   "date": "2026-11-30",
   "rollout": 100,
   "telecharger": {
-    "windows": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.15.23/FactSpeed-Setup-10.15.23.exe",
-    "windows_taille": 143775752,
+    "windows": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.15.24/FactSpeed-Setup-10.15.24.exe",
+    "windows_taille": 143776134,
     "mac_arm64": null,
     "mac_intel": null,
     "page": "https://github.com/FactSpeed/factspeed-releases/releases/latest"
   },
-  "empreintes": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.15.23/SHA256SUMS.txt",
+  "empreintes": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.15.24/SHA256SUMS.txt",
   "nouveautes": [
     {
       "titre": "Ajouté",
       "items": [
-        "Digest enrichi pour l'app mobile v1.1.0 : série du CA sur 7 jours"
+        "Synchronisation complète avec l'app mobile FactSpeed Mobile (v2.1) :",
+        "Le solde client suit exactement la règle du logiciel (factures, situations"
+      ]
+    },
+    {
+      "titre": "Côté app (dépôt FactSpeedfactspeed-mobile)",
+      "items": [
+        "Onglets Tableau, Ventes, Clients, Stock, Alertes, Profil ; icône adaptative",
+        "⚠️ Correction : les versions 1.0 à 2.0 de l'app affichaient des tarifs"
       ]
     },
     {
       "titre": "Qualité",
       "items": [
-        "645 tests verts (bornes étendues 7j/20 documents, téléphone transmis,"
+        "646 tests verts (digest : bornes, schéma, solde client = règle du bureau,"
       ]
     }
   ]
