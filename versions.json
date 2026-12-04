@@ -1,36 +1,41 @@
 {
   "produit": "FactSpeed",
-  "latest": "10.15.24",
-  "tag": "v10.15.24",
-  "date": "2026-11-30",
+  "latest": "10.16.0",
+  "tag": "v10.16.0",
+  "date": "2026-12-04",
   "rollout": 100,
   "telecharger": {
-    "windows": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.15.24/FactSpeed-Setup-10.15.24.exe",
-    "windows_taille": 143776134,
+    "windows": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.16.0/FactSpeed-Setup-10.16.0.exe",
+    "windows_taille": 143784817,
     "mac_arm64": null,
     "mac_intel": null,
     "page": "https://github.com/FactSpeed/factspeed-releases/releases/latest"
   },
-  "empreintes": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.15.24/SHA256SUMS.txt",
+  "empreintes": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.16.0/SHA256SUMS.txt",
   "nouveautes": [
     {
       "titre": "Ajouté",
       "items": [
-        "Synchronisation complète avec l'app mobile FactSpeed Mobile (v2.1) :",
-        "Le solde client suit exactement la règle du logiciel (factures, situations"
+        "Gestion à distance depuis l'app mobile : le téléphone appairé peut",
+        "Appairage obligatoire : dans Paramètres → Entreprise → « Téléphone —",
+        "Actions sûres uniquement : créer/modifier un client, ajouter une note,",
+        "Écrans de contrôle sur le téléphone (recalculés à chaque relève) :",
+        "Toast « Action mobile appliquée/refusée » dans le logiciel + journal des"
       ]
     },
     {
-      "titre": "Côté app (dépôt FactSpeedfactspeed-mobile)",
+      "titre": "Sécurité",
       "items": [
-        "Onglets Tableau, Ventes, Clients, Stock, Alertes, Profil ; icône adaptative",
-        "⚠️ Correction : les versions 1.0 à 2.0 de l'app affichaient des tarifs"
+        "La ligne d'état `remoteControl` (appareils, empreintes, code d'appairage,",
+        "Idempotence réseau : un même ordre rejoué ne s'applique jamais deux",
+        "Refus motivés et journalisés : gestion désactivée, appareil inconnu ou"
       ]
     },
     {
       "titre": "Qualité",
       "items": [
-        "646 tests verts (digest : bornes, schéma, solde client = règle du bureau,"
+        "674 tests (28 nouveaux) : module pur (schémas bornés, appairage, contrôle),",
+        "⚠️ Les endpoints côté site (dépôt des ordres, résultats, contrôle) restent"
       ]
     }
   ]
