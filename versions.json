@@ -1,41 +1,37 @@
 {
   "produit": "FactSpeed",
-  "latest": "10.16.0",
-  "tag": "v10.16.0",
-  "date": "2026-12-04",
+  "latest": "10.17.0",
+  "tag": "v10.17.0",
+  "date": "2026-12-05",
   "rollout": 100,
   "telecharger": {
-    "windows": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.16.0/FactSpeed-Setup-10.16.0.exe",
-    "windows_taille": 143784817,
-    "mac_arm64": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.16.0/FactSpeed-10.16.0-arm64.dmg",
-    "mac_intel": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.16.0/FactSpeed-10.16.0-x64.dmg",
+    "windows": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.17.0/FactSpeed-Setup-10.17.0.exe",
+    "windows_taille": 143786145,
+    "mac_arm64": null,
+    "mac_intel": null,
     "page": "https://github.com/FactSpeed/factspeed-releases/releases/latest"
   },
-  "empreintes": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.16.0/SHA256SUMS.txt",
+  "empreintes": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.17.0/SHA256SUMS.txt",
   "nouveautes": [
     {
       "titre": "Ajouté",
       "items": [
-        "Gestion à distance depuis l'app mobile : le téléphone appairé peut",
-        "Appairage obligatoire : dans Paramètres → Entreprise → « Téléphone —",
-        "Actions sûres uniquement : créer/modifier un client, ajouter une note,",
-        "Écrans de contrôle sur le téléphone (recalculés à chaque relève) :",
-        "Toast « Action mobile appliquée/refusée » dans le logiciel + journal des"
+        "Formule de licence Auto-Entrepreneur (ae) — 4ᵉ formule aux côtés de",
+        "Souscription sur factspeed.com (TRANS-SITE) : la carte et le n°",
+        "Libellé complet partout : activation d'une clé AE → écran de"
       ]
     },
     {
-      "titre": "Sécurité",
+      "titre": "Corrigé",
       "items": [
-        "La ligne d'état `remoteControl` (appareils, empreintes, code d'appairage,",
-        "Idempotence réseau : un même ordre rejoué ne s'applique jamais deux",
-        "Refus motivés et journalisés : gestion désactivée, appareil inconnu ou"
+        "Sélecteur de code promo : les formules vendues par le site (AE) n'y"
       ]
     },
     {
       "titre": "Qualité",
       "items": [
-        "674 tests (28 nouveaux) : module pur (schémas bornés, appairage, contrôle),",
-        "⚠️ Les endpoints côté site (dépôt des ordres, résultats, contrôle) restent"
+        "Anti-contournement de l'essai AUDITÉ (aucune action nécessaire) :",
+        "Tests : 679 (5 nouveaux — offre ae, totaux forfaitaires, siteOnly"
       ]
     }
   ]
