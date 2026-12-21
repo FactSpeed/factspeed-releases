@@ -1,17 +1,17 @@
-version: 10.17.0
+version: 10.17.1
 files:
-  - url: https://github.com/FactSpeed/factspeed-releases/releases/download/v10.17.0/FactSpeed-10.17.0-x64.zip
-    sha512: Jn+FRw9530FPt1yxRmMT3KdfWA/qyThMvUgb2aHOfSRYXcWEKPApLMyjUak7wQ1M+vx75BprOGze1kRlI1dXbA==
-    size: 161497993
-  - url: https://github.com/FactSpeed/factspeed-releases/releases/download/v10.17.0/FactSpeed-10.17.0-arm64.zip
-    sha512: dUKvHKu4cuBtcL4OCPPcOub61tJ33oFloeoJVCvCL3zajZFPjwyQnBW8HIQ4zdA7YFaHrnrCjH1tz6bTUrFknw==
-    size: 154738018
-  - url: https://github.com/FactSpeed/factspeed-releases/releases/download/v10.17.0/FactSpeed-10.17.0-x64.dmg
-    sha512: QZEQoF4GdO1eqaKaMkV/8LHpmJZbqVFD28ktBua7rBbBrk4H0DvagQ5NKwDrSY09P3RhXh4XQ0vu86Jsu3jjpA==
-    size: 152645057
-  - url: https://github.com/FactSpeed/factspeed-releases/releases/download/v10.17.0/FactSpeed-10.17.0-arm64.dmg
-    sha512: Qr5lpzY1c90A5dZ9mqy3zURZ8tC3LkzLiz4lK/Ue5M/4ra7VtM6nnUAswBtkViWFpL/D32jazldCO7J5qYzcaw==
-    size: 146887500
-path: https://github.com/FactSpeed/factspeed-releases/releases/download/v10.17.0/FactSpeed-10.17.0-x64.zip
-sha512: Jn+FRw9530FPt1yxRmMT3KdfWA/qyThMvUgb2aHOfSRYXcWEKPApLMyjUak7wQ1M+vx75BprOGze1kRlI1dXbA==
-releaseDate: '2026-12-05T02:57:05.115Z'
+  - url: https://github.com/FactSpeed/factspeed-releases/releases/download/v10.17.1/FactSpeed-10.17.1-x64.zip
+    sha512: rIwBim61OjZMn/37aMv/5lHybQcHtD72rb9HdvLylzzvBEWso8pfUY2n4wvU40W0y8wn9tNjaP3bQKxwLGohFQ==
+    size: 161498379
+  - url: https://github.com/FactSpeed/factspeed-releases/releases/download/v10.17.1/FactSpeed-10.17.1-arm64.zip
+    sha512: +J75xBYd1nBHxvgDHcF0Sqcuf/5wQys/pxuOnAC4UvcyY5Wj1bfe3AQS8y2QvgYYQigj2NR4BAda8gvGDQOkmA==
+    size: 154738400
+  - url: https://github.com/FactSpeed/factspeed-releases/releases/download/v10.17.1/FactSpeed-10.17.1-x64.dmg
+    sha512: JZ08jvtiRZYf64vRMJ+0HY81XyOU1TOfk3xZasVIqwYScW8OgxkAk+mP5hm9GiBJ0oKXwTy8ECOQQdocdEbJ8g==
+    size: 152646364
+  - url: https://github.com/FactSpeed/factspeed-releases/releases/download/v10.17.1/FactSpeed-10.17.1-arm64.dmg
+    sha512: AXDqIdPiF7X1E1nQ9eyRfqNL9Kg8rJVrgdjHbypjudR3qIKg7EfdQn+5olCYPHvuXTvYyo6urGPBV6SBMnm1MQ==
+    size: 146889480
+path: https://github.com/FactSpeed/factspeed-releases/releases/download/v10.17.1/FactSpeed-10.17.1-x64.zip
+sha512: rIwBim61OjZMn/37aMv/5lHybQcHtD72rb9HdvLylzzvBEWso8pfUY2n4wvU40W0y8wn9tNjaP3bQKxwLGohFQ==
+releaseDate: '2026-12-21T03:33:59.185Z'
