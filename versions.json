@@ -1,37 +1,35 @@
 {
   "produit": "FactSpeed",
-  "latest": "10.17.0",
-  "tag": "v10.17.0",
-  "date": "2026-12-05",
+  "latest": "10.17.1",
+  "tag": "v10.17.1",
+  "date": "2026-12-21",
   "rollout": 100,
   "telecharger": {
-    "windows": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.17.0/FactSpeed-Setup-10.17.0.exe",
-    "windows_taille": 143786145,
-    "mac_arm64": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.17.0/FactSpeed-10.17.0-arm64.dmg",
-    "mac_intel": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.17.0/FactSpeed-10.17.0-x64.dmg",
+    "windows": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.17.1/FactSpeed-Setup-10.17.1.exe",
+    "windows_taille": 143786391,
+    "mac_arm64": null,
+    "mac_intel": null,
     "page": "https://github.com/FactSpeed/factspeed-releases/releases/latest"
   },
-  "empreintes": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.17.0/SHA256SUMS.txt",
+  "empreintes": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.17.1/SHA256SUMS.txt",
   "nouveautes": [
-    {
-      "titre": "Ajouté",
-      "items": [
-        "Formule de licence Auto-Entrepreneur (ae) — 4ᵉ formule aux côtés de",
-        "Souscription sur factspeed.com (TRANS-SITE) : la carte et le n°",
-        "Libellé complet partout : activation d'une clé AE → écran de"
-      ]
-    },
     {
       "titre": "Corrigé",
       "items": [
-        "Sélecteur de code promo : les formules vendues par le site (AE) n'y"
+        "Suppression d'un client référencé (DB-A6) : un client ayant un véhicule,",
+        "Import CSV en mode « mettre à jour » (DB-A5) : l'upsert plantait la"
+      ]
+    },
+    {
+      "titre": "Sécurité",
+      "items": [
+        "Gardes d'action resserrées (ACC-B5) : la facturation récurrente par lot"
       ]
     },
     {
       "titre": "Qualité",
       "items": [
-        "Anti-contournement de l'essai AUDITÉ (aucune action nécessaire) :",
-        "Tests : 679 (5 nouveaux — offre ae, totaux forfaitaires, siteOnly"
+        "688 tests (9 nouveaux, contre-épreuve rouge/vert sur l'upsert) "
       ]
     }
   ]
