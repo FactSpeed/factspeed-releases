@@ -1,28 +1,22 @@
 {
   "produit": "FactSpeed",
-  "latest": "10.17.2",
-  "tag": "v10.17.2",
+  "latest": "10.17.3",
+  "tag": "v10.17.3",
   "date": "2026-12-21",
   "rollout": 100,
   "telecharger": {
-    "windows": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.17.2/FactSpeed-Setup-10.17.2.exe",
-    "windows_taille": 143786503,
-    "mac_arm64": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.17.2/FactSpeed-10.17.2-arm64.dmg",
-    "mac_intel": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.17.2/FactSpeed-10.17.2-x64.dmg",
+    "windows": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.17.3/FactSpeed-Setup-10.17.3.exe",
+    "windows_taille": 143786528,
+    "mac_arm64": null,
+    "mac_intel": null,
     "page": "https://github.com/FactSpeed/factspeed-releases/releases/latest"
   },
-  "empreintes": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.17.2/SHA256SUMS.txt",
+  "empreintes": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.17.3/SHA256SUMS.txt",
   "nouveautes": [
     {
       "titre": "Corrigé",
       "items": [
-        "Boîte d'impression Windows (IMP-002) : elle ne s'ouvrait pas et le"
-      ]
-    },
-    {
-      "titre": "Qualité",
-      "items": [
-        "692 tests (4 nouveaux) ; preuve bout-en-bout : le vrai flux d'impression"
+        "Montant en lettres arabe délavé (DOC-001) : sur les factures, la ligne"
       ]
     }
   ]
