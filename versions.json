@@ -5,8 +5,8 @@
   "date": "2026-12-22",
   "rollout": 100,
   "telecharger": {
-    "windows": "https://github.com/FactSpeed/factspeed-releases/releases/latest",
-    "windows_taille": null,
+    "windows": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.18.1/FactSpeed-Setup-10.18.1.exe",
+    "windows_taille": 144879019,
     "mac_arm64": null,
     "mac_intel": null,
     "page": "https://github.com/FactSpeed/factspeed-releases/releases/latest"
