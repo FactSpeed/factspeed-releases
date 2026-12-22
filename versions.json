@@ -1,26 +1,22 @@
 {
   "produit": "FactSpeed",
-  "latest": "10.18.0",
-  "tag": "v10.18.0",
+  "latest": "10.18.1",
+  "tag": "v10.18.1",
   "date": "2026-12-22",
   "rollout": 100,
   "telecharger": {
-    "windows": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.18.0/FactSpeed-Setup-10.18.0.exe",
-    "windows_taille": 144878559,
+    "windows": "https://github.com/FactSpeed/factspeed-releases/releases/latest",
+    "windows_taille": null,
     "mac_arm64": null,
     "mac_intel": null,
     "page": "https://github.com/FactSpeed/factspeed-releases/releases/latest"
   },
-  "empreintes": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.18.0/SHA256SUMS.txt",
+  "empreintes": "https://github.com/FactSpeed/factspeed-releases/releases/download/v10.18.1/SHA256SUMS.txt",
   "nouveautes": [
     {
-      "titre": "Interface (UI-036)",
+      "titre": "Corrigé",
       "items": [
-        "Nouvelle mise en page « Google Drive » dans la charte FactSpeed (fond",
-        "Barre latérale : bouton « Nouveau document » en pilule (icône dossier,",
-        "Accès rapide : cartes « Dossier client » pour vos 4 clients les plus",
-        "Corrigé au passage : le bouton « ⚡ Facture » (conversion en 1 clic)",
-        "Toutes les fonctionnalités existantes sont conservées : filtres (statut,"
+        "Fenêtre « Quoi de neuf » restée à 10.17.2 (UI-037) : après la mise à"
       ]
     }
   ]
